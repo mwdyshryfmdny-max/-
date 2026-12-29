@@ -1,0 +1,6 @@
+{
+  "name": "المراكمين - AL MORAKMEEN",
+  "description": "منصة عربية تنافسية للإنتاجية وإدارة الغرف والمهام والتحديات — راكمنا كتير... بس هنخلّصها سوا!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">المراكمين</string>
+    <string name="app_slogan">راكمنا كتير... بس هنخلّصها سوا!</string>
+    <string name="widget_small_desc">عرض نقاطك ونقاط المنافس والمتصدر للغرفة المختارة</string>
+    <string name="widget_medium_desc">عرض النقاط والمهام المعلقة وآخر إنجاز</string>
+    <string name="widget_large_desc">عرض لوحة الصدارة وملخص المهام والتحدي النشط</string>
+</resources>
